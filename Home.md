@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Headless `Service.qml` singleton, `BarWidget.qml`, `MeetingLogic.js`, Python probes/transcriber, and Mermaid flow diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Mouse/keyboard controls, Hyprland bindings, `shell.json` configuration, local Whisper backends, and privacy
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Testing Hyprland/PipeWire plugins without a live desktop, separating pure logic from QML, and singleton services
+
 ## What Was Explored Here
 
 - Detecting active calls across browser tabs/PWAs and native apps without cloud APIs using `hyprctl clients -j`, PipeWire (`pw-dump`, `wpctl`), and user-owned V4L2 `/dev/video*` handles
